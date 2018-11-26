@@ -1,0 +1,21 @@
+## Task
+
+Tasks are array of simple objects with some properties.
+
+Every task object should contain this properties:
+* `id {string|int}` - gantt-elastic will track changes in task array by this value
+* `label {string}` - label which will be displayed inside chart or task list
+* `start {string|int|Date}` - start property could be date string (ISO 8601) `'2018-10-04T21:00:00'`, milisecond timestamp (int) or Date
+* `duration {int}` - how long will take to finish task in second - for one day = 24*60*60
+* `progress {float|int}` - value from 0 to 100 (percent)
+* `type {string}` - `project`, `milestone` or `task`
+
+## Change detection
+
+You can modify task just by changing your input `tasks` object - gantt-elastic will watch this object and update accordingly.
+
+If you need add task after initialization - just use `tasks.push({/* your task data */})` where `tasks` is your initial array - gantt-elastic will watch this array to.
+
+If you need remove task during execution use `tasks = tasks.filter(...)` method.
+
+Full array change detection documentation go to [change detection](https://vuejs.org/v2/guide/list.html#Array-Change-Detection)
