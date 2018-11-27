@@ -32,7 +32,7 @@ If you need remove task during execution use `state.tasks = state.tasks.filter(.
 Full array change detection documentation go to [change detection](https://vuejs.org/v2/guide/list.html#Array-Change-Detection)
 
 #### Example
-working example of the code below can be fount [here](https://github.com/neuronetio/gantt-elastic/blob/master/examples/vue.edit.html)
+working example of the code below can be found in examples folder [right here](https://github.com/neuronetio/gantt-elastic/blob/master/examples/vue.edit.html)
 
 ```javascript
 // create instance
