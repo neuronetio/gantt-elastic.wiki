@@ -29,7 +29,7 @@ If you need add task after initialization - just use `state.tasks.push({/* your 
 
 If you need remove task during execution use `state.tasks = state.tasks.filter(...)` method.
 
-Full array change detection documentation go to [change detection](https://vuejs.org/v2/guide/list.html#Array-Change-Detection)
+For full array change detection documentation go to [change detection](https://vuejs.org/v2/guide/list.html#Array-Change-Detection)
 
 #### Example
 working example of the code below can be found in examples folder [right here](https://github.com/neuronetio/gantt-elastic/blob/master/examples/vue.edit.html)
