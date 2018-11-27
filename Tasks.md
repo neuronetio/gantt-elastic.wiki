@@ -13,8 +13,8 @@ Every task object should contain this properties:
 
 ## Change detection
 
-You can modify task just by changing your input `tasks` object - gantt-elastic will watch this object and update accordingly mess things up.
-But be careful what you are doing with tasks in other parts of your application because you might accidentally .
+You can modify task just by changing your input `tasks` object - gantt-elastic will watch this object and update accordingly.
+But be careful what you are doing with tasks in other parts of your application because you might accidentally mess things up.
 
 This was the easiest way if you don't need to add or remove tasks.
 
