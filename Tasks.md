@@ -22,7 +22,7 @@ This was the easiest way if you don't need to add or remove tasks.
 
 If you need to add or remove tasks you must listen to `gantt-elastic.ready` event which will bring you internal gantt instance with `state` property.
 `state` property contains all methods and data used by gantt-elastic.
-Task are placed at `ganttInstance.state.tasks` array.
+Tasks are placed at `ganttElasticInstance.state.tasks` array.
 Just catch `gantt-elastic.ready` event and save `ganttElasticInstance` or just `ganttElasticInstance.state` to global or local variable to be able to modify it.
 
 If you need add task after initialization - just use `state.tasks.push({/* your task data */})` where `state` is state delivered by `ready` event - gantt-elastic will watch this array and update everything for you.
