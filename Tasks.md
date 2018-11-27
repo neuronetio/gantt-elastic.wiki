@@ -14,7 +14,7 @@ Every task object should contain this properties:
 ## Change detection
 
 You can modify task just by changing your input `tasks` object - gantt-elastic will watch this object and update accordingly.
-But be carefull what you are doing with tasks in other parts of application because you might accidentally damage gantt.
+But be careful what you are doing with tasks in other parts of your application because you might accidentally .
 
 This was the easiest way if you don't need to add or remove tasks.
 
@@ -25,9 +25,9 @@ If you need to add or remove tasks you must listen to `gantt-elastic.ready` even
 Task are placed at `ganttInstance.state.tasks` array.
 Just catch `gantt-elastic.ready` event and save `ganttElasticInstance` or just `ganttElasticInstance.state` to global or local variable to be able to modify it.
 
-If you need add task after initialization - just use `tasks.push({/* your task data */})` where `tasks` is your initial array - gantt-elastic will watch this array to.
+If you need add task after initialization - just use `state.tasks.push({/* your task data */})` where `state` is state delivered by `ready` event - gantt-elastic will watch this array and update everything for you.
 
-If you need remove task during execution use `tasks = tasks.filter(...)` method.
+If you need remove task during execution use `state.tasks = state.tasks.filter(...)` method.
 
 Full array change detection documentation go to [change detection](https://vuejs.org/v2/guide/list.html#Array-Change-Detection)
 
