@@ -14,9 +14,65 @@ Every task object should contain this properties:
 ## Change detection
 
 You can modify task just by changing your input `tasks` object - gantt-elastic will watch this object and update accordingly.
+But be carefull what you are doing with tasks in other parts of application because you might accidentally damage gantt.
+
+This was the easiest way if you don't need to add or remove tasks.
+
+### Adding / removing a task
+
+If you need to add or remove tasks you must listen to `gantt-elastic.ready` event which will bring you out internal gantt instance with `state` property.
+`state` property contains all methods and data used by gantt-elastic.
+Task are placed at `ganttInstance.state.tasks` array.
+Just catch `gantt-elastic.ready` event and save `ganttElasticInstance` or just `ganttElasticInstance.state` to global or local variable to be able to modify it.
 
 If you need add task after initialization - just use `tasks.push({/* your task data */})` where `tasks` is your initial array - gantt-elastic will watch this array to.
 
 If you need remove task during execution use `tasks = tasks.filter(...)` method.
 
 Full array change detection documentation go to [change detection](https://vuejs.org/v2/guide/list.html#Array-Change-Detection)
+
+#### Example
+working example of the code below can be fount [here](https://github.com/neuronetio/gantt-elastic/blob/master/examples/vue.edit.html)
+
+```javascript
+// create instance
+    const app = new Vue({
+      components: {
+        'gantt-elastic': GanttElastic
+      },
+      data: {
+        tasks,
+        options
+      }
+    });
+
+    // gantt state which will be updated in realtime
+    let ganttState;
+
+    // listen to 'gantt-elastic.ready' or 'gantt-elastic.mounted' event
+    // to get the gantt state for realtime modification
+    app.$on('gantt-elastic.ready', (ganttElasticInstance) => {
+      ganttState = ganttElasticInstance.state;
+      console.log('gantt-elastic ready!', ganttState);
+    });
+
+    // mount gantt to DOM
+    app.$mount('#app');
+
+    function update() {
+      const row = document.getElementById('row').value;
+      const name = document.getElementById('name').value;
+      const value = document.getElementById('value').value;
+      ganttState.tasks[row][name] = value;
+    }
+
+    function deleteRow() {
+      const row = Number(document.getElementById('delrow').value);
+      ganttState.tasks = ganttState.tasks.filter((task, index) => {
+        if (index === row) {
+          console.log('removing task', task, index)
+        }
+        return index !== row;
+      });
+    }
+```
