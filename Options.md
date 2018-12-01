@@ -13,6 +13,7 @@ Gantt-elastic is not yet released so some options may change or dissapear (some 
     },
     width: 0,
     height: 0,
+    maxRows: 20,
     scope: {
       before: 1,
       after: 1
