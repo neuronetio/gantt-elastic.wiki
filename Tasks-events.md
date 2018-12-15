@@ -57,3 +57,5 @@ For example
       console.log('gantt-elastic ready!', ganttState);
     });
 ```
+
+You can show some popup or modal when some event occurs.
