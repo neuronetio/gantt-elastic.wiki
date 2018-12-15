@@ -63,3 +63,17 @@ For example
 If you are running vue app just listen those events on gantt-elastic component.
 
 `<gantt-elastic @gantt-elastic-chart-task-click="onTaskClick"></gantt-elastic>`
+
+If you are using bundled version
+
+```javascript
+const ganttElastic = GanttElastic.mount({
+      el: '#gantt', // <- your container id
+      tasks: tasks,
+      options: options
+    });
+    // listen to events
+    ganttElastic.$on('gantt-elastic-chart-task-click',({event, data})=>{
+      console.log("task clicked! let's do some crazy shit!", {event, data});
+    });
+```
