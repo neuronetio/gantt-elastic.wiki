@@ -19,6 +19,8 @@ To react on those events you need to listen `gantt-elastic.chart.(task type).(ev
 When event is fired, you will get original `event` and task `data` as one function argument (one object).
 `event` is original event and `data` is task which is clicked or hovered etc.
 
+You can show some popup or modal when some event occurs.
+
 For example
 
 ```javascript
@@ -57,5 +59,3 @@ For example
       console.log('gantt-elastic ready!', ganttState);
     });
 ```
-
-You can show some popup or modal when some event occurs.
