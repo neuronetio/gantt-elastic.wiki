@@ -76,7 +76,7 @@ const app = GanttElastic.mount({
 app.$on('gantt-elastic-ready', (instance)=>{
      ganttElastic = instance;
      ganttElastic.$on('gantt-elastic-chart-task-click',({event, data})=>{
-      console.log("task clicked! let's do some crazy shit!", {event, data});
+      console.log("task clicked!", {event, data});
     });
 });
 ```
