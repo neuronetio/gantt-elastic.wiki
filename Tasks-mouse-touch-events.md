@@ -67,16 +67,13 @@ If you are running vue app just listen those events on gantt-elastic component.
 If you are using bundled version
 
 ```javascript
-let ganttElastic;
 const app = GanttElastic.mount({
     el: '#gantt', // <- your container id
     tasks: tasks,
-    options: options
-});
-app.$on('gantt-elastic-ready', (instance)=>{
-     ganttElastic = instance;
-     ganttElastic.$on('chart-task-click',({event, data})=>{
-      console.log("task clicked!", {event, data});
-    });
+    options: options,
+    ready(instance)=>{
+     instance.$on('chart-task-click',({event, data})=>{
+       console.log("task clicked!", {event, data});
+    }
 });
 ```
