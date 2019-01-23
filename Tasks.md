@@ -36,16 +36,7 @@ working example of the code below can be found in examples folder [right here](h
         options
       }
     });
-
-    // gantt state which will be updated in realtime
-    let ganttState;
-
-    // listen to 'gantt-elastic-ready' or 'gantt-elastic.mounted' event
-    // to get the gantt state for realtime modification
-    app.$on('gantt-elastic-ready', (ganttElasticInstance) => {
-      console.log('gantt-elastic ready!', ganttState);
-    });
-
+   
     // mount gantt to DOM
     app.$mount('#app');
 
