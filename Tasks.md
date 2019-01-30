@@ -10,7 +10,7 @@ Every task object should contain this properties:
 * `progress {float|int}` - value from 0 to 100 (percent)
 * `type {string}` - `project`, `milestone` or `task`
 * `style {object}` - optional, you can look at CSS page of this wiki and grab some styles
-
+* `collapsed {boolean}` - optional, for task that have children, task will be collapsed after initialization
 ## Change detection
 
 You can modify task just by changing your input `tasks` object - gantt-elastic will watch this object and update accordingly.
