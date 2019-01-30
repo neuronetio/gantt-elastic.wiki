@@ -2,3 +2,4 @@
 * [Options](https://github.com/neuronetio/gantt-elastic/wiki/Options)
 * [Tasks](https://github.com/neuronetio/gantt-elastic/wiki/Tasks)
 * [Tasks mouse touch events](https://github.com/neuronetio/gantt-elastic/wiki/Tasks-mouse-touch-events)
+* [Locale](https://github.com/neuronetio/gantt-elastic/wiki/Locale)
