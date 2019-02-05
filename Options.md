@@ -44,6 +44,8 @@ Gantt-elastic is not yet released so some options may change or dissapear (some 
       percent: 100,
     },
     calendar: {
+      showWorkingDays: true,
+      workingDays: [1, 2, 3, 4, 5],
       gap: 6,
       height: 0,
       hour: {
