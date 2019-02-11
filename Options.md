@@ -38,7 +38,6 @@ Gantt-elastic is not yet released so some options may change or dissapear (some 
         display: true,
       },
       expander: {
-        type: 'chart',
         display: false,
         displayIfTaskListHidden: true,
         offset: 4,
@@ -60,7 +59,6 @@ Gantt-elastic is not yet released so some options may change or dissapear (some 
       width: 0,
       minWidth: 18,
       expander: {
-        type: 'task-list',
         size: 16,
         columnWidth: 24,
         padding: 16,
