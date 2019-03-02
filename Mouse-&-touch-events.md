@@ -80,6 +80,10 @@ For example
       ganttInstance.$on('chart-project-click', ({ event, data }) => {
         console.log('project clicked!', { event, data })
       });
+      // listen to task list milestone click event
+      ganttInstance.$on('taskList-milestone-click', ({ event, data, column }) => {
+        console.log('milestone clicked!', { event, data, column })
+      });
 
       console.log('gantt-elastic ready!', ganttState);
     });
