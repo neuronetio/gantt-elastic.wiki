@@ -35,7 +35,7 @@ columns:[
     expander: true,
     html: true,
     events: {
-      click({ task, column }) {
+      click({ event, task, column }) {
         alert('description clicked!\n' + task.label);
       }
     }
