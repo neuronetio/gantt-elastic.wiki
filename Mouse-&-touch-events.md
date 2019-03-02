@@ -16,8 +16,33 @@ Events are fired separately for each of task type (task, milestone, project).
 
 To react on those events you need to listen `chart-(task type)-(event name)` where `(task type)` is `task`,`milestone` or `project` and `(event name)` is `click`, `touchstart`, `mouseup` and so on...
 
+Same events are available for task list `taskList-column-(event name)` like `taskList-column-click`.
+
 When event is fired, you will get original `event` and task `data` as one function argument (one object).
 `event` is original event and `data` is task which is clicked or hovered etc.
+
+When task list event is fired you will have an `event`, `task` and `column` properties to disposition.
+You can also add event listener to column settings, so you don't need to find out which column is clicked.
+for example
+```javascript
+columns:[
+/* ... */
+  {
+    id: 2,
+    label: 'Description',
+    value: 'label',
+    width: 200,
+    expander: true,
+    html: true,
+    events: {
+      click({ task, column }) {
+        alert('description clicked!\n' + task.label);
+      }
+    }
+  },
+/* ... */
+]
+```
 
 You can show some popup or modal when some event occurs.
 
