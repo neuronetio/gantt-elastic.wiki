@@ -3,7 +3,7 @@ You can set locale as `locale` option like this:
 ```javascript
 /* other options */
 locale: {
-  'code':'fr',
+  'name':'fr',
   'Now': 'Aujourd\'hui',
   'X-Scale': 'Zoom',
   'Y-Scale': 'Interligne',
