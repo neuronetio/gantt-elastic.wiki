@@ -5,8 +5,8 @@ Tasks are array of simple objects with some properties.
 Every task object should contain this properties:
 * `id {string|number}` - gantt-elastic will track changes in task array by this value
 * `label {string}` - label which will be displayed inside chart or task list
-* `start {string|number|Date}` - start property could be date string (ISO 8601) `'2018-10-04T21:00:00'`, milisecond timestamp (int) or Date
-* `duration {number}` - how long will take to finish task in milliseconds - for one day = 24x60x60x1000
+* `start {number}` - millisecond timestamp
+* `end {humber}` or `duration {number}` - `end` = millisecond time stamp, or `duration` - how long will take to finish task in milliseconds - for one day = 24x60x60x1000
 * `progress {number}` - value from 0 to 100 (percent)
 * `type {string}` - `project`, `milestone` or `task`
 * `style {object}` - optional, you can look at CSS page of this wiki and grab some styles
