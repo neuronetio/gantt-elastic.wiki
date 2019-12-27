@@ -1,1 +1,1 @@
-project moved to https://github.com/neuronetio/gantt-schedule-timeline-calendar
+project moved to [gantt-schedule-timeline-calendar](https://github.com/neuronetio/gantt-schedule-timeline-calendar)
