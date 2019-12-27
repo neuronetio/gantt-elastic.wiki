@@ -1,1 +1,1 @@
-soon
+project moved to https://github.com/neuronetio/gantt-schedule-timeline-calendar
